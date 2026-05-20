@@ -1,0 +1,18 @@
+# Neuroimaging files
+*.nii
+*.nii.gz
+*.img
+*.hdr
+*.mat
+
+# SPM
+3am/spm/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data
+datasets/
+data/
